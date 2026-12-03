@@ -1,0 +1,13 @@
+{
+  "name": "ui",
+  "version": "1.0.0",
+  "description": "Build application screens (dashboards, finance, CRM, admin) whose numbers agree with each other, with plain-SVG charts, semantic tables, a responsive app shell and scoped light and dark tokens, then check contrast, clipping, focus and the arithmetic itself with a script.",
+  "author": {
+    "name": "Scrolltide",
+    "url": "https://www.scrolltide.co"
+  },
+  "homepage": "https://github.com/scrolltide/ui-skill",
+  "repository": "https://github.com/scrolltide/ui-skill",
+  "license": "MIT",
+  "keywords": ["dashboard", "app ui", "admin panel", "data visualization", "design tokens", "accessibility", "react"]
+}

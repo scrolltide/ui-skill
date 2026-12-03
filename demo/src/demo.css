@@ -1,0 +1,11 @@
+/* The demo page only. */
+html,
+body {
+  margin: 0;
+  background: #0b0d10;
+}
+
+html[data-theme='light'],
+html[data-theme='light'] body {
+  background: #f4f2ee;
+}
